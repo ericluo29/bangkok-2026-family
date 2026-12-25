@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2026 曼谷家庭旅行</title><style>body{margin:0;font-family:"Noto Serif TC",serif;background:#f6f1e7;color:#26303a}header{height:84vh;background:url(images/bkk-023.jpg) center 42%/cover;display:flex;align-items:flex-end;color:#fff}header div{padding:40px;background:linear-gradient(transparent,rgba(15,35,55,.8));width:100%}h1{font-size:clamp(34px,7vw,64px);margin:0}header p{font-size:18px}nav{position:sticky;top:0;background:#14555aee;padding:10px;text-align:center;z-index:5}nav a{color:#e8f2f8;margin:0 8px;text-decoration:none;font-size:14px}section{max-width:1180px;margin:0 auto;padding:44px 20px}section>p{line-height:1.9;font-size:17px}.date{color:#17707a;letter-spacing:2px;font-size:14px}h2{font-size:32px;margin:8px 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}figure{margin:0;background:#fff;padding:8px;box-shadow:0 2px 10px rgba(39,65,86,.12)}figure img{width:100%;height:300px;object-fit:cover;cursor:pointer;display:block}figcaption{padding:10px 4px 4px;font-size:15px;line-height:1.6}figcaption span{display:block;color:#999;font-size:12px}.mood{background:#efe3d0}.mood p{font-size:18px;line-height:2}#lb{display:none;position:fixed;inset:0;background:rgba(10,18,28,.95);z-index:50;text-align:center}#lb img{max-width:92vw;max-height:82vh;margin-top:4vh}#lb button{position:absolute;background:none;border:none;color:#fff;font-size:42px;cursor:pointer}#close{top:10px;right:22px}#prev{left:16px;top:45%}#next{right:16px;top:45%}#cap{color:#eee;padding:12px;font-size:16px}
+/* Motion effects v3 (no snow) */
+html{scroll-behavior:smooth}
+header,.hero{position:relative;overflow:hidden}
+header::before{content:"";position:absolute;inset:-6%;background-image:var(--hero,none);background-position:center 30%;background-size:cover;animation:kb 18s ease-in-out infinite alternate;z-index:0}
+header>*{position:relative;z-index:1}
+.hero>img{animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1) translateY(0)}to{transform:scale(1.12) translateY(-2%)}}
+h1{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+#progress{position:fixed;top:0;left:0;height:3px;background:#e08a4c;width:0;z-index:99}
+html.motion figure,html.motion .card{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease;transform-style:preserve-3d;will-change:transform}
+html.motion figure.in,html.motion .card.in{opacity:1;transform:none}
+figure:hover,.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(0,0,0,.28)}
+figure img,.card img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+figure:hover img,.card:hover img{transform:scale(1.045)}
+.grid,.cards{perspective:900px}
+html.motion section h2,html.motion .ch h2{position:relative;display:inline-block}
+html.motion section h2::after,html.motion .ch h2::after{content:"";position:absolute;left:0;bottom:-6px;height:3px;width:0;background:linear-gradient(90deg,#e08a4c,#f0c040);transition:width 1s cubic-bezier(.2,.7,.2,1) .2s}
+html.motion section h2.in::after,html.motion .ch h2.in::after{width:100%}
+nav a{transition:color .25s}
+nav a.active{color:#ffd9ae;font-weight:700}
+#topBtn{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;background:#274156;color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(14px);transition:all .4s ease;z-index:60;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+#topBtn.show{opacity:1;pointer-events:auto;transform:none}
+#topBtn:hover{background:#e08a4c;transform:translateY(-3px)}
+#lb img{animation:zoomin .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes zoomin{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html.motion figure,html.motion .card{opacity:1;transform:none}}
+header::before{background-position:center 42%}</style><script>document.documentElement.classList.add('motion')</script></head><body>
+<header><div><h1>2026 曼谷家庭旅行</h1><p>2026 年 4 月 3 日 – 4 月 5 日 · 一家人把日子過慢 · 泳池、市集、爵士與 SPA</p></div></header>
+<nav><a href="#ch1">4月3日</a><a href="#ch2">4月4日</a><a href="#ch3">4月5日</a><a href="#mood">心情寫照</a></nav>
+<section id="ch1"><div class="date">2026 年 4 月 3 日</div><h2>4月3日 · 抵達曼谷，泳池與樂團</h2><p>抵達曼谷的第一天，先把步調放下來。住進 Sheraton Grande Sukhumvit，花園泳池藏在熱帶植物之間，藍色水道繞著石雕與大樹，城市的熱氣到了這裡先退一半。下午逛商場，美食街燈籠高掛，外星人裝置和紅色怪獸輪流搶鏡；晚上回到飯店酒吧，現場樂團開唱，炸物、啤酒和舉杯的笑臉，把第一天收得熱熱鬧鬧。</p><div class="grid"><figure><img src="images/bkk-001.jpg" alt="飯店花園泳池藏在熱帶植物之間，石雕盤坐在藍色水道旁" loading="lazy"><figcaption>飯店花園泳池藏在熱帶植物之間，石雕盤坐在藍色水道旁<span>2026-04-03 15:24</span></figcaption></figure>
+<figure><img src="images/bkk-002.jpg" alt="換個角度看泳池，女神石雕守著水邊，紅傘在綠意後面" loading="lazy"><figcaption>換個角度看泳池，女神石雕守著水邊，紅傘在綠意後面<span>2026-04-03 15:24</span></figcaption></figure>
+<figure><img src="images/bkk-003.jpg" alt="商場美食街燈籠一串串亮著，櫃位一路延伸到看不見底" loading="lazy"><figcaption>商場美食街燈籠一串串亮著，櫃位一路延伸到看不見底<span>2026-04-03 16:48</span></figcaption></figure>
+<figure><img src="images/bkk-004.jpg" alt="和黃色外星人裝置合照，旁邊還有一整排小外星人" loading="lazy"><figcaption>和黃色外星人裝置合照，旁邊還有一整排小外星人<span>2026-04-03 16:50</span></figcaption></figure>
+<figure><img src="images/bkk-005.jpg" alt="紅色怪獸裝置舉手打招呼，背著黃色背包站在商場裡" loading="lazy"><figcaption>紅色怪獸裝置舉手打招呼，背著黃色背包站在商場裡<span>2026-04-03 17:36</span></figcaption></figure>
+<figure><img src="images/bkk-006.jpg" alt="坐在藍色長椅上滑手機，背後牆面畫著鐵塔圖案" loading="lazy"><figcaption>坐在藍色長椅上滑手機，背後牆面畫著鐵塔圖案<span>2026-04-03 17:36</span></figcaption></figure>
+<figure><img src="images/bkk-007.jpg" alt="飯店酒吧裡樂團登台，藍色燈光把舞台和沙發一起染藍" loading="lazy"><figcaption>飯店酒吧裡樂團登台，藍色燈光把舞台和沙發一起染藍<span>2026-04-03 21:25</span></figcaption></figure>
+<figure><img src="images/bkk-008.jpg" alt="桌上炸物、爆米花和啤酒都到齊，聽歌先配這一桌" loading="lazy"><figcaption>桌上炸物、爆米花和啤酒都到齊，聽歌先配這一桌<span>2026-04-03 21:49</span></figcaption></figure>
+<figure><img src="images/bkk-009.jpg" alt="兩個人在沙發座舉杯合照，笑著看鏡頭" loading="lazy"><figcaption>兩個人在沙發座舉杯合照，笑著看鏡頭<span></span></figcaption></figure>
+<figure><img src="images/bkk-010.jpg" alt="樂團近一點看，紅色貝斯和綠色頭髮的主唱最搶眼" loading="lazy"><figcaption>樂團近一點看，紅色貝斯和綠色頭髮的主唱最搶眼<span>2026-04-03 21:57</span></figcaption></figure>
+<figure><img src="images/bkk-011.jpg" alt="喝到一半的啤酒杯旁，放著飯店的杯墊" loading="lazy"><figcaption>喝到一半的啤酒杯旁，放著飯店的杯墊<span>2026-04-03 21:59</span></figcaption></figure>
+<figure><img src="images/bkk-012.jpg" alt="主唱雙手高舉帶動氣氛，舞台燈光轉成深藍" loading="lazy"><figcaption>主唱雙手高舉帶動氣氛，舞台燈光轉成深藍<span>2026-04-03 23:58</span></figcaption></figure></div></section><section id="ch2"><div class="date">2026 年 4 月 4 日</div><h2>4月4日 · 市集與爵士夜</h2><p>第二天從飯店走廊的泰式木雕開始，抬頭是 BTS 高架軌道，曼谷的日常在頭頂來來去去。中午鑽進恰圖恰一帶的市集商場，動漫公仔塞滿玻璃櫃，冰台上大蝦一字排開，逛街和看食材都很有戲。下午走進爵士酒吧，黑白肖像掛滿牆；入夜後女歌手站上舞台，吉他、鋼琴和鼓一起把夜晚放慢。</p><div class="grid"><figure><img src="images/bkk-013.jpg" alt="在飯店走廊的泰式木雕旁舉手擺姿勢，笑得開心" loading="lazy"><figcaption>在飯店走廊的泰式木雕旁舉手擺姿勢，笑得開心<span>2026-04-04 09:52</span></figcaption></figure>
+<figure><img src="images/bkk-014.jpg" alt="站在高處看 BTS 高架軌道沿著大路延伸，車流在下方" loading="lazy"><figcaption>站在高處看 BTS 高架軌道沿著大路延伸，車流在下方<span>2026-04-04 10:25</span></figcaption></figure>
+<figure><img src="images/bkk-015.jpg" alt="市集商場的玻璃櫃裡塞滿動漫公仔，密密麻麻看不完" loading="lazy"><figcaption>市集商場的玻璃櫃裡塞滿動漫公仔，密密麻麻看不完<span>2026-04-04 12:51</span></figcaption></figure>
+<figure><img src="images/bkk-016.jpg" alt="一排公仔坐在木架邊緣，腳懸空晃著，像在等主人帶回家" loading="lazy"><figcaption>一排公仔坐在木架邊緣，腳懸空晃著，像在等主人帶回家<span>2026-04-04 12:52</span></figcaption></figure>
+<figure><img src="images/bkk-017.jpg" alt="公仔店走道兩旁全是展示櫃，逛的人慢慢往深處走" loading="lazy"><figcaption>公仔店走道兩旁全是展示櫃，逛的人慢慢往深處走<span>2026-04-04 13:18</span></figcaption></figure>
+<figure><img src="images/bkk-018.jpg" alt="冰台上大蝦排得整整齊齊，長鬚還帶著海水的亮光" loading="lazy"><figcaption>冰台上大蝦排得整整齊齊，長鬚還帶著海水的亮光<span>2026-04-04 15:46</span></figcaption></figure>
+<figure><img src="images/bkk-019.jpg" alt="爵士酒吧午後還安靜，圓桌和黑白肖像等著夜晚開場" loading="lazy"><figcaption>爵士酒吧午後還安靜，圓桌和黑白肖像等著夜晚開場<span>2026-04-04 20:00</span></figcaption></figure>
+<figure><img src="images/bkk-020.jpg" alt="女歌手站上舞台，吉他手在旁邊，粉紅燈光灑下來" loading="lazy"><figcaption>女歌手站上舞台，吉他手在旁邊，粉紅燈光灑下來<span>2026-04-04 20:12</span></figcaption></figure>
+<figure><img src="images/bkk-021.jpg" alt="換成藍色燈光的爵士舞台，鼓手和鋼琴都進了畫面" loading="lazy"><figcaption>換成藍色燈光的爵士舞台，鼓手和鋼琴都進了畫面<span>2026-04-04 20:18</span></figcaption></figure>
+<figure><img src="images/bkk-022.jpg" alt="女歌手握著麥克風唱歌，背後是整面城市夜景圖" loading="lazy"><figcaption>女歌手握著麥克風唱歌，背後是整面城市夜景圖<span>2026-04-04 20:42</span></figcaption></figure></div></section><section id="ch3"><div class="date">2026 年 4 月 5 日</div><h2>4月5日 · Paragon、Belga 與 SPA</h2><p>第三天從窗邊早餐開始，三個人坐在大片玻璃前，窗外是 BTS 軌道和曼谷的樓群，陽光把桌上的咖啡和果汁都照亮。搭 BTS 去 Siam Paragon，春季裝置裡風車和花朵開成一片；中午在 Belga 吃方形披薩、喝啤酒，杯子上就印著店名。下午轉進 BHAWA SPA，按摩床、足浴盆和花瓣浴缸輪流登場；夜裡坐在店門口藍門旁合照，這一天用放鬆收尾。</p><div class="grid"><figure><img src="images/bkk-023.jpg" alt="飯店早餐三個人坐在窗邊，窗外是 BTS 軌道與曼谷樓群" loading="lazy"><figcaption>飯店早餐三個人坐在窗邊，窗外是 BTS 軌道與曼谷樓群<span>2026-04-05 09:02</span></figcaption></figure>
+<figure><img src="images/bkk-024.jpg" alt="BTS 月台上三個人自拍，列車正停在身後" loading="lazy"><figcaption>BTS 月台上三個人自拍，列車正停在身後<span>2026-04-05 10:21</span></figcaption></figure>
+<figure><img src="images/bkk-025.jpg" alt="Siam Paragon 春季裝置，風車、花朵和粉紅裙女孩站在草地上" loading="lazy"><figcaption>Siam Paragon 春季裝置，風車、花朵和粉紅裙女孩站在草地上<span>2026-04-05 10:38</span></figcaption></figure>
+<figure><img src="images/bkk-026.jpg" alt="百貨櫥窗的絲巾圖案，黑金配色排成對稱的花紋" loading="lazy"><figcaption>百貨櫥窗的絲巾圖案，黑金配色排成對稱的花紋<span>2026-04-05 10:39</span></figcaption></figure>
+<figure><img src="images/bkk-027.jpg" alt="Belga 餐廳裡綠色樑柱和圓燈，兩個人坐在沙發座等餐" loading="lazy"><figcaption>Belga 餐廳裡綠色樑柱和圓燈，兩個人坐在沙發座等餐<span>2026-04-05 12:04</span></figcaption></figure>
+<figure><img src="images/bkk-028.jpg" alt="靠窗的長桌邊三個人坐好，整面玻璃把陽光放進來" loading="lazy"><figcaption>靠窗的長桌邊三個人坐好，整面玻璃把陽光放進來<span>2026-04-05 12:15</span></figcaption></figure>
+<figure><img src="images/bkk-029.jpg" alt="舉起 Belga 的啤酒杯對鏡頭笑，泡沫還在杯口" loading="lazy"><figcaption>舉起 Belga 的啤酒杯對鏡頭笑，泡沫還在杯口<span>2026-04-05 12:17</span></figcaption></figure>
+<figure><img src="images/bkk-030.jpg" alt="兩個人碰杯，桌上薯條和炸物剛上桌" loading="lazy"><figcaption>兩個人碰杯，桌上薯條和炸物剛上桌<span>2026-04-05 12:18</span></figcaption></figure>
+<figure><img src="images/bkk-031.jpg" alt="三個人圍著方形披薩自拍，有人手裡還拿著一片" loading="lazy"><figcaption>三個人圍著方形披薩自拍，有人手裡還拿著一片<span>2026-04-05 12:25</span></figcaption></figure>
+<figure><img src="images/bkk-032.jpg" alt="舉著紅色啤酒比讚，窗邊光線落在笑臉上" loading="lazy"><figcaption>舉著紅色啤酒比讚，窗邊光線落在笑臉上<span>2026-04-05 12:27</span></figcaption></figure>
+<figure><img src="images/bkk-033.jpg" alt="方形披薩近拍，起司和配料鋪滿整塊木板" loading="lazy"><figcaption>方形披薩近拍，起司和配料鋪滿整塊木板<span>2026-04-05 12:33</span></figcaption></figure>
+<figure><img src="images/bkk-034.jpg" alt="窗邊一杯 Belga 啤酒，琥珀色在陽光下透亮" loading="lazy"><figcaption>窗邊一杯 Belga 啤酒，琥珀色在陽光下透亮<span>2026-04-05 13:27</span></figcaption></figure>
+<figure><img src="images/bkk-035.jpg" alt="百貨建築外牆掛著星形裝飾，柱廊在藍天下很氣派" loading="lazy"><figcaption>百貨建築外牆掛著星形裝飾，柱廊在藍天下很氣派<span>2026-04-05 14:20</span></figcaption></figure>
+<figure><img src="images/bkk-036.jpg" alt="走在空橋步道上，欄杆外是曼谷的街道與高樓" loading="lazy"><figcaption>走在空橋步道上，欄杆外是曼谷的街道與高樓<span>2026-04-05 14:20</span></figcaption></figure>
+<figure><img src="images/bkk-037.jpg" alt="BHAWA SPA 房間裡兩張按摩床鋪好，托盤放在床尾" loading="lazy"><figcaption>BHAWA SPA 房間裡兩張按摩床鋪好，托盤放在床尾<span>2026-04-05 15:38</span></figcaption></figure>
+<figure><img src="images/bkk-038.jpg" alt="兩張藤椅前放著足浴銅盆，花草抱枕靠在椅背上" loading="lazy"><figcaption>兩張藤椅前放著足浴銅盆，花草抱枕靠在椅背上<span>2026-04-05 15:38</span></figcaption></figure>
+<figure><img src="images/bkk-039.jpg" alt="黑色浴缸裡漂著花瓣，牛奶浴已經放好" loading="lazy"><figcaption>黑色浴缸裡漂著花瓣，牛奶浴已經放好<span>2026-04-05 15:38</span></figcaption></figure>
+<figure><img src="images/bkk-040.jpg" alt="按摩床尾的銅托盤，蘭花、藥草包和小碗排得整齊" loading="lazy"><figcaption>按摩床尾的銅托盤，蘭花、藥草包和小碗排得整齊<span>2026-04-05 15:39</span></figcaption></figure>
+<figure><img src="images/bkk-041.jpg" alt="另一張床的托盤換成金色小碗，旁邊一碗紅色花瓣" loading="lazy"><figcaption>另一張床的托盤換成金色小碗，旁邊一碗紅色花瓣<span>2026-04-05 15:39</span></figcaption></figure>
+<figure><img src="images/bkk-042.jpg" alt="夜裡坐在 BHAWA 藍門旁合照，招牌燈亮在頭頂" loading="lazy"><figcaption>夜裡坐在 BHAWA 藍門旁合照，招牌燈亮在頭頂<span>2026-04-05 19:48</span></figcaption></figure></div></section>
+<section id="mood" class="mood"><div class="date">心情寫照</div><h2>〈曼谷，慢慢來〉</h2><p>這趟曼谷，沒有趕景點的行程表。第一天在飯店花園泳池邊看水道繞過石雕，下午逛商場跟外星人和紅怪獸合照，晚上坐在酒吧沙發裡聽樂團唱歌，啤酒喝到一半，杯墊上還留著水痕。</p><p>第二天鑽進市集商場看公仔，冰台上的大蝦排得比人還整齊；下午爵士酒吧還沒開唱，黑白肖像先在牆上等，入夜後女歌手的聲音把整間店放慢。第三天窗邊早餐、BTS、Paragon 的春季花園、Belga 的方形披薩，最後把自己交給 SPA 的按摩床和花瓣浴缸。</p><p>一家人旅行最珍貴的，往往不是去了多遠的地方，而是三個人坐在同一張桌子前，窗外列車來來去去，桌上咖啡還熱著。曼谷的熱、商場的冷氣、爵士的藍光、披薩的起司香，都被慢慢收進這幾天裡。</p><p>後記：同一年聖誕，我們又回到 Sheraton Grande Sukhumvit，慶祝結婚二十週年。春天的家庭旅行和冬天的紀念日，在同一間飯店相遇——原來有些地方去過一次，就會變成下一次回來的理由。</p></section>
+<div id="lb"><button id="close">×</button><button id="prev">‹</button><img id="lbimg"><button id="next">›</button><div id="cap"></div></div>
+<script>var imgs=[].slice.call(document.querySelectorAll('figure img')),cur=0,lb=document.getElementById('lb');
+function show(i){cur=(i+imgs.length)%imgs.length;document.getElementById('lbimg').src=imgs[cur].src;document.getElementById('cap').textContent=imgs[cur].alt;lb.style.display='block'}
+imgs.forEach(function(im,i){im.onclick=function(){show(i)}});
+document.getElementById('close').onclick=function(){lb.style.display='none'};
+document.getElementById('prev').onclick=function(e){e.stopPropagation();show(cur-1)};
+document.getElementById('next').onclick=function(e){e.stopPropagation();show(cur+1)};
+document.addEventListener('keydown',function(e){if(lb.style.display!=='block')return;if(e.key==='Escape')lb.style.display='none';if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});</script>
+<script>
+(function(){
+var header=document.querySelector('header');
+if(header){var bg=getComputedStyle(header).backgroundImage;if(bg&&bg!=='none'){document.documentElement.style.setProperty('--hero',bg);header.style.backgroundImage='none';}}
+var bar=document.createElement('div');bar.id='progress';document.body.appendChild(bar);
+var tb=document.createElement('button');tb.id='topBtn';tb.textContent='↑';tb.title='回到頂部';tb.onclick=function(){scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(tb);
+var hd=document.querySelector('header>div,.hero .t');
+addEventListener('scroll',function(){var h=document.documentElement,y=h.scrollTop;bar.style.width=(y/(h.scrollHeight-h.clientHeight)*100)+'%';tb.classList.toggle('show',y>700);if(hd&&y<innerHeight)hd.style.transform='translateY('+(y*.28)+'px)';},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.1});
+document.querySelectorAll('figure,.card').forEach(function(f,i){f.style.transitionDelay=(i%4)*70+'ms';io.observe(f);});
+document.querySelectorAll('section h2,.ch h2').forEach(function(el){io.observe(el);});
+if(matchMedia('(pointer:fine)').matches){document.querySelectorAll('figure,.card').forEach(function(f){
+ f.addEventListener('pointermove',function(e){var r=f.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f.style.transform='translateY(-6px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)';});
+ f.addEventListener('pointerleave',function(){f.style.transform='';});
+});}
+var secs=[].slice.call(document.querySelectorAll('section[id]')),links=[].slice.call(document.querySelectorAll('nav a'));
+if(secs.length&&links.length){var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('active',a.hash==='#'+e.target.id);});});},{rootMargin:'-35% 0px -55% 0px'});secs.forEach(function(s){io2.observe(s);});}
+})();
+</script>
+</body></html>
